@@ -163,4 +163,4 @@ npm run dev
 
 ---
 
-*Projeto desenvolvido para portfolio de Data Engineering + Fullstack. Todos os dados exibidos no dashboard são simulados com base em padrões reais de consumo.*
+*Projeto desenvolvido by Thais Karoline*
